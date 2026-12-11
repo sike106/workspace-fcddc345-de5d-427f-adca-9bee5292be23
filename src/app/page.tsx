@@ -1427,6 +1427,27 @@ function AuthPage({
             className="bg-slate-800/50 backdrop-blur-xl rounded-2xl p-8 pt-10 border border-slate-700"
           >
 
+          <div className="space-y-2">
+            <button
+              type="button"
+              onClick={handleGuest}
+              disabled={loading}
+              className="w-full py-3.5 bg-linear-to-r from-blue-500 to-purple-500 rounded-lg font-semibold hover:opacity-90 transition-opacity disabled:opacity-50 flex items-center justify-center gap-2"
+            >
+              <User className="w-4 h-4" />
+              Continue as Guest
+            </button>
+            <p className="text-center text-xs text-slate-400">
+              Login zaroori nahi hai. Guest mode me turant padhai shuru karo.
+            </p>
+          </div>
+
+          <div className="my-5 flex items-center gap-3 text-xs text-slate-500">
+            <div className="h-px flex-1 bg-slate-700" />
+            <span>or login to save your progress</span>
+            <div className="h-px flex-1 bg-slate-700" />
+          </div>
+
           <form onSubmit={handleSubmit} className="space-y-4">
             {authMode === 'signup' && (
               <>
@@ -1522,16 +1543,6 @@ function AuthPage({
             </div>
           )}
 
-          <div className="mt-6 pt-6 border-t border-slate-700">
-            <button
-              onClick={handleGuest}
-              disabled={loading}
-              className="w-full py-3 bg-slate-700 hover:bg-slate-600 rounded-lg font-medium transition-colors flex items-center justify-center gap-2"
-            >
-              <User className="w-4 h-4" />
-              Continue as Guest
-            </button>
-          </div>
         </motion.div>
       </div>
       </div>
