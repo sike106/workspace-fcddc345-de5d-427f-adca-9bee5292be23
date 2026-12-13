@@ -70,13 +70,6 @@ export default function AdScripts() {
         async: true,
         attrs: { 'data-cfasync': 'false' },
       },
-      {
-        id: 'quge5',
-        src: 'https://quge5.com/88/tag.min.js',
-        async: true,
-        attrs: { 'data-zone': '322978', 'data-cfasync': 'false' },
-        target: 'body',
-      },
     ]
 
     specs.forEach(injectScript)
