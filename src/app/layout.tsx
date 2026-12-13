@@ -78,9 +78,6 @@ export default function RootLayout({
                   var u = new URL(url, window.location.href);
                   if (u.origin === window.location.origin) return true;
                   var allowedHosts = [
-                    'quge5.com',
-                    'profitablecpmratenetwork.com',
-                    'pl28976126.profitablecpmratenetwork.com',
                     'pagead2.googlesyndication.com',
                     'google.com',
                     'accounts.google.com',
