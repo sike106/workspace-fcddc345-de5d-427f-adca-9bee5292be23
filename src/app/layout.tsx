@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
-import AdScripts from "@/components/AdScripts";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -134,6 +133,11 @@ export default function RootLayout({
           }}
         />
         <meta name="google-adsense-account" content="ca-pub-6942703237637346" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6942703237637346"
+          crossOrigin="anonymous"
+        />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground relative min-h-screen overflow-x-hidden`}
@@ -163,7 +167,6 @@ export default function RootLayout({
         <div className="fixed inset-0 -z-10 bg-linear-to-br from-slate-900 via-blue-950 to-slate-900" />
         {children}
         <Toaster />
-        <AdScripts />
       </body>
     </html>
   );
